@@ -1,0 +1,14 @@
+> [E1] As a player, I want to be taken to a main menu in order to assess my options -> E2
+
+> > [E1.1] As a player, I want to be able to start the game from the main menu in order to play
+
+> > [E1.2] As a player, I want to be able to have an options menu in order to see how I can adjust my playing experience
+
+> > > [E1.2.1] As a player, I want to be able to adjust my options in order to adjust my playing experience
+
+> > [E1.3] As a player, I want to be able to have a How To Play menu in order to understand how to play the game.
+
+> > [E1.4] As a player, I want to be able to exit the game via the main menu
+
+
+
