@@ -18,7 +18,7 @@ Hardware Interface: This product should be able to run well on most modern syste
 
 Memory Constraints: Considering the look of the game and it's relative length, it should not take more than 1GB of memory to install. Sound files should be compressed as much as possible and images should use the jpeg format, unless that would severely hinder the quality of a texture or sprite, in which case a png may be used.
 
-*Software Attributes
+* Software Attributes
 
 Reliability: The game should be able to run at a constant 60 fps if the user system is within the hardware requirements range. Crashes should be rare to non-existent.
 
