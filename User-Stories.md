@@ -14,3 +14,7 @@
 
 > [E2] As a player, I want to have a pause menu in order to pause the game
 
+> > [E2.1] As a player, I want to be able to access the How To Play, Options, and Exit Game functions in the pause menu in order to save time.
+
+
+
