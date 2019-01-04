@@ -1,1 +1,1 @@
-# This is a lore bible. Any and all writers must refer to this text before integrating any kind of new mechanic or story aspect
+This is a lore bible. Any and all writers must refer to this text before integrating any kind of new mechanic or story aspect
